@@ -5,9 +5,9 @@
   systemd.services.asusd.serviceConfig.ConfigurationDirectory = "asusd";
   services.supergfxd.enable = true;
 
-  services.udev.extraRules = ''
-    SUBSYSTEM=="power_supply", KERNEL=="BAT1", ATTR{charge_control_end_threshold}="80"
-  '';
+  # services.udev.extraRules = ''
+    # SUBSYSTEM=="power_supply", KERNEL=="BAT1", ATTR{charge_control_end_threshold}="80"
+  # '';
 
   hardware.graphics = {
     enable = true;
