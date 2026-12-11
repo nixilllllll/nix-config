@@ -14,7 +14,7 @@
     ../../modules/hardware/razer.nix
     ../../modules/graphics/fonts.nix
     ../../modules/graphics/niri.nix
-#    ../../modules/graphics/plasma.nix
+    ../../modules/steam.nix
   ];
 
   # This value determines the NixOS release from which the default
