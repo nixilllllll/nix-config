@@ -1,10 +1,4 @@
-{ pkgs, ... }:
-
 {
-  imports = [
-    ./aliases.nix # Подключаем твои алиасы
-  ];
-
   programs.zsh = {
     enable = true;
     enableCompletion = true;
@@ -20,6 +14,4 @@
       zstyle ':completion:*' menu select
     '';
   };
-
-  programs.starship.enable = true;
 }
