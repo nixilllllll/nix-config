@@ -7,14 +7,19 @@
     ./hardware-configuration.nix
     ./boot.nix
     ./hardware.nix
-    ../../modules/network.nix
+
+    ../../profiles/laptop.nix
+
     ../../modules/proxy.nix
     ../../modules/core.nix
-    ../../modules/virtualisation.nix
+
     ../../modules/hardware/razer.nix
+
     ../../modules/graphics/fonts.nix
     ../../modules/graphics/niri.nix
-    ../../modules/steam.nix
+    ../../modules/graphics/steam.nix
+
+    ../../modules/dev/virtualisation.nix
   ];
 
   # This value determines the NixOS release from which the default
@@ -24,5 +29,4 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "26.05"; # Did you read the comment?
-
 }
