@@ -1,23 +1,8 @@
-{ pkgs, pkgs-unstable, ... }:
+{ pkgs, ... }:
 
 {
-  hardware.i2c.enable = true;
-  users.users.xbscure.extraGroups = [ "i2c" ];
-
-  hardware.bluetooth.enable = true;
-
-  security.rtkit.enable = true;
-  services.pipewire = {
-    enable = true;
-    alsa.enable = true;
-    alsa.support32Bit = true;
-    pulse.enable = true;
-  };
-
-  services.upower.enable = true;
-  services.power-profiles-daemon.enable = true;
-
   imports = [
+    ./noctalia-shell.nix
     ./noctalia-greeter.nix
   ];
 
@@ -27,12 +12,6 @@
   };
 
   environment.systemPackages = with pkgs; [
-    pkgs-unstable.noctalia
-    ddcutil
-    brightnessctl
     xwayland-satellite
-    walker
-    elephant
-    nautilus
   ];
 }

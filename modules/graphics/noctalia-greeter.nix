@@ -10,6 +10,8 @@
       name = "Bibata-Modern-Classic";
     };
 
+    passwordlessSyncUsers = [ "xbscure" ];
+
     settings = {
       output = {
         scale = 1.0;

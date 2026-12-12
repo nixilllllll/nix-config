@@ -12,9 +12,12 @@
   imports = [
     ./hardware-configuration.nix
     ./boot.nix
+
+    ../../profiles/laptop.nix
+
     ../../modules/core.nix
-    ../../modules/network.nix
     ../../modules/proxy.nix
+
     ../../modules/graphics/niri.nix
     ../../modules/graphics/fonts.nix
   ];
