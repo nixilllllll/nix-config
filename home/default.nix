@@ -2,7 +2,6 @@
   imports = [
     ./shell
     ./cli
-    ./dev
     ./programs
     ./appearance
   ];

@@ -9,6 +9,7 @@
     ./hardware.nix
 
     ../../profiles/laptop.nix
+    ../../profiles/dev.nix
 
     ../../modules/proxy.nix
     ../../modules/core.nix
@@ -18,8 +19,6 @@
     ../../modules/graphics/fonts.nix
     ../../modules/graphics/niri.nix
     ../../modules/graphics/steam.nix
-
-    ../../modules/dev/virtualisation.nix
   ];
 
   # This value determines the NixOS release from which the default
