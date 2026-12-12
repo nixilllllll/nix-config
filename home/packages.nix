@@ -3,8 +3,6 @@
 {
   home.packages = with pkgs; [
     # --- PROGRAMMING ---
-    go
-    gopls
     python3
     ruff
 
@@ -28,7 +26,8 @@
 
     obsidian
     onlyoffice-desktopeditors
-
+    nautilus
+    
     # --- MISC ---
     bibata-cursors
     papirus-icon-theme
