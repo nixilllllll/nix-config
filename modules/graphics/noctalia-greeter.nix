@@ -11,6 +11,14 @@
     };
 
     settings = {
+      output = {
+        scale = 1.0;
+        use_synced_settings = false;
+
+        width = 1920;
+        height = 1080;
+      };
+      
       cursor.size = 24;
       keyboard.layout = "us";
 
