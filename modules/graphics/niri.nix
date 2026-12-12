@@ -17,18 +17,9 @@
   services.upower.enable = true;
   services.power-profiles-daemon.enable = true;
 
-  services.greetd = {
-    enable = true;
-    useTextGreeter = true;
-
-    settings = {
-      default_session = {
-        command = "${pkgs.greetd}/bin/agreety --cmd niri-session";
-        user = "greeter";
-      };
-    }
-    ;
-  };
+  imports = [
+    ./noctalia-greeter.nix
+  ];
 
   programs.niri = {
     enable = true;
