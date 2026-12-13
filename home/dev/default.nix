@@ -1,4 +1,4 @@
-{ pkgs-unstable, ... }:
+{ pkgs, pkgs-unstable, ... }:
 
 {
   imports = [
@@ -7,5 +7,8 @@
     ./python.nix
   ];
 
-  home.packages = [ pkgs-unstable.codex ];
+  home.packages = [
+    pkgs.gh
+    pkgs-unstable.codex
+  ];
 }
