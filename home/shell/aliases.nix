@@ -13,7 +13,8 @@ in
 
     # --- USER ---
     ac = "${editor} ~/.config/nixos/home/shell/aliases.nix";
-
+    niric = "cd ~/.config/niri";
+    
     # --- SYSTEM ---
     logout = "niri msg action quit";
     g-status = "supergfxctl -g";
