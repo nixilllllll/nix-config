@@ -5,7 +5,5 @@
     ansible
     ansible-lint
     sshpass
-    nil
-    nixd
   ];
 }

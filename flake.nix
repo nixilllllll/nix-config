@@ -22,6 +22,7 @@
     }@inputs:
     let
       system = "x86_64-linux";
+      primaryUser = "xbscure";
       pkgs-unstable = import nixpkgs-unstable {
         inherit system;
         config.allowUnfree = true;
@@ -31,7 +32,7 @@
         hostName:
         nixpkgs.lib.nixosSystem {
           inherit system;
-          specialArgs = { inherit pkgs-unstable inputs; };
+          specialArgs = { inherit pkgs-unstable inputs primaryUser; };
           modules = [
             ./hosts/${hostName}/configuration.nix
             home-manager.nixosModules.home-manager
@@ -40,7 +41,7 @@
               home-manager.useGlobalPkgs = true;
               home-manager.useUserPackages = true;
               home-manager.extraSpecialArgs = { inherit pkgs-unstable; };
-              home-manager.users.xbscure = import ./home;
+              home-manager.users.${primaryUser} = import ./home;
             }
           ];
         };

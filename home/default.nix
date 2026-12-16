@@ -1,11 +1,9 @@
-{ ... }:
-
 {
   imports = [
-    ./packages.nix
-    ./shell.nix
-    ./dev.nix
-    ./shared/programs/gui.nix
+    ./shell
+    ./cli
+    ./programs
+    ./appearance
   ];
 
   home.username = "xbscure";

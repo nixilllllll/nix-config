@@ -4,6 +4,7 @@
   imports = [
     ./noctalia-shell.nix
     ./noctalia-greeter.nix
+    ./gnome-apps.nix
   ];
 
   programs.niri = {
