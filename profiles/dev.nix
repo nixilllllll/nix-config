@@ -2,7 +2,8 @@
 
 {
   imports = [
-    ../modules/dev/virtualisation.nix
+    ../modules/virtualisation/libvirt.nix
+    ../modules/virtualisation/docker.nix
   ];
 
   home-manager.users.${primaryUser}.imports = [
