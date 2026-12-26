@@ -14,7 +14,8 @@
     ./boot.nix
 
     ../../profiles/laptop.nix
-
+    ../../profiles/office.nix
+    
     ../../modules/core.nix
     ../../modules/proxy.nix
 
