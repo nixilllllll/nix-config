@@ -5,7 +5,6 @@
     ./alacritty.nix
     ./browsers.nix
     ./communication.nix
-    ./onlyoffice.nix
   ];
 
   home.packages = with pkgs; [
