@@ -15,6 +15,8 @@ in
     ac = "${editor} ~/.config/nixos/home/shell/aliases.nix";
     niric = "cd ~/.config/niri";
     
+    lg = "lazygit";
+    
     # --- SYSTEM ---
     logout = "niri msg action quit";
     g-status = "supergfxctl -g";
