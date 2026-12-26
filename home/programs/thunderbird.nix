@@ -4,7 +4,7 @@
   programs.thunderbird = {
     enable = true;
     package = pkgs-unstable.thunderbird;
-  } 
+  }; 
 }
 
 
