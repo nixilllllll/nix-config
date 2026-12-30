@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, pkgs-unstable, ... }:
 
 {
   imports = [
@@ -10,6 +10,7 @@
   programs.niri = {
     enable = true;
     useNautilus = true;
+    package = pkgs-unstable.niri;
   };
 
   environment.systemPackages = with pkgs; [
