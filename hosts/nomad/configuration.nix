@@ -11,9 +11,9 @@
     ../../profiles/laptop.nix
     ../../profiles/dev.nix
     ../../profiles/office.nix
-    
+
     ../../modules/proxy.nix
-    ../../modules/core.nix
+    ../../modules/core
 
     ../../modules/hardware/razer.nix
 

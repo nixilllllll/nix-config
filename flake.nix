@@ -14,10 +14,8 @@
 
   outputs =
     {
-      self,
       nixpkgs,
       nixpkgs-unstable,
-      home-manager,
       ...
     }@inputs:
     let
@@ -35,14 +33,7 @@
           specialArgs = { inherit pkgs-unstable inputs primaryUser; };
           modules = [
             ./hosts/${hostName}/configuration.nix
-            home-manager.nixosModules.home-manager
             inputs.happ-nix.nixosModules.default
-            {
-              home-manager.useGlobalPkgs = true;
-              home-manager.useUserPackages = true;
-              home-manager.extraSpecialArgs = { inherit pkgs-unstable; };
-              home-manager.users.${primaryUser} = import ./home;
-            }
           ];
         };
     in

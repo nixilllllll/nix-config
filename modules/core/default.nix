@@ -1,6 +1,8 @@
 { pkgs, ... }:
 
 {
+  imports = [ ./home-manager.nix ];
+
   # --- NIX FEATURES ---
   nix.settings.experimental-features = [
     "nix-command"
@@ -8,7 +10,6 @@
   ];
 
   nixpkgs.config.allowUnfree = true;
-  home-manager.backupFileExtension = "backup";
 
   # --- USERS and SHELL ---
   programs.zsh.enable = true;

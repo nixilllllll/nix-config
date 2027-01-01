@@ -15,8 +15,8 @@
 
     ../../profiles/laptop.nix
     ../../profiles/office.nix
-    
-    ../../modules/core.nix
+
+    ../../modules/core
     ../../modules/proxy.nix
 
     ../../modules/graphics/niri.nix
