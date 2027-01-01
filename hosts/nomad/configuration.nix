@@ -8,6 +8,7 @@
     ./boot.nix
     ./hardware.nix
 
+    ../../profiles/common.nix
     ../../profiles/laptop.nix
     ../../profiles/dev.nix
     ../../profiles/office.nix

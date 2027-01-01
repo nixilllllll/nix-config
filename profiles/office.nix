@@ -1,9 +1,7 @@
-{ primaryUser, ... }:
-
 {
-  home-manager.users.${primaryUser}.imports = [
-    ../home/programs/thunderbird.nix
-    ../home/programs/onlyoffice.nix
-    ../home/programs/typst.nix
+  imports = [
+    ../modules/office/thunderbird.nix
+    ../modules/office/onlyoffice.nix
+    ../modules/office/typst.nix
   ];
 }

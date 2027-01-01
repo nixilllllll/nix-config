@@ -13,6 +13,7 @@
     ./hardware-configuration.nix
     ./boot.nix
 
+    ../../profiles/common.nix
     ../../profiles/laptop.nix
     ../../profiles/office.nix
 

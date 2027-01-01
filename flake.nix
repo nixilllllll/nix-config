@@ -33,7 +33,6 @@
           specialArgs = { inherit pkgs-unstable inputs primaryUser; };
           modules = [
             ./hosts/${hostName}/configuration.nix
-            inputs.happ-nix.nixosModules.default
           ];
         };
     in

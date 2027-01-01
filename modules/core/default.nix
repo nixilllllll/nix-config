@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, primaryUser, ... }:
 
 {
   imports = [ ./home-manager.nix ];
@@ -11,23 +11,21 @@
 
   nixpkgs.config.allowUnfree = true;
 
-  # --- USERS and SHELL ---
-  programs.zsh.enable = true;
+  # --- USERS ---
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
-  users.users."xbscure" = {
+  users.users.${primaryUser} = {
     isNormalUser = true;
-    home = "/home/xbscure";
-    group = "xbscure";
-    description = "xbscure";
+    home = "/home/${primaryUser}";
+    group = primaryUser;
+    description = primaryUser;
     extraGroups = [
       "networkmanager"
       "wheel"
     ];
-    shell = pkgs.zsh;
   };
 
-  users.groups.xbscure = { };
+  users.groups.${primaryUser} = { };
 
   # --- TIMEZONE and LOCALES ---
   time.timeZone = "Europe/Moscow";

@@ -1,8 +1,0 @@
-{ pkgs-unstable, ... }:
-
-{
-  home.packages = with pkgs-unstable; [
-    telegram-desktop
-    vesktop
-  ];
-}
