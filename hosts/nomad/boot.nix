@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   boot.loader.efi.canTouchEfiVariables = true;
@@ -15,15 +15,20 @@
     theme = "bgrt";
   };
 
+  boot.consoleLogLevel = 0;
+  boot.initrd.verbose = false;
+
   boot.kernelParams = [
     "nvidia-drm.modeset=1"
     "nvidia-drm.fbdev=1"
+
     "quiet"
     "splash"
     "boot.shell_on_fail"
-    "loglevel=3"
+    "systemd.show_status=false"
     "rd.systemd.show_status=false"
-    "rd.udev.log_level=3"
+    "rd.udev.log_level=emerg"
+    "udev.log_level=emerg"
     "vt.global_cursor_default=0"
   ];
 }
